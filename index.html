@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Arabic Alphabet</title>
+
+    <link href="style.css" rel="stylesheet">
+    <script src="script.js" defer></script>
+
+</head>
+<body>
+
+<!--menu-->
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+    <div class="menu-content">
+
+        <ul class="menu-items">
+            <li><a href="#" id="defaultMenu" onclick="location.reload()">- Arabic Alphabet</a></li><br>
+            <li><a href="#" id="beginningMenu" onclick="generateArabicLetters('beginning')">- Initial forms</a></li><br>
+            <li><a href="#" id="middleMenu" onclick="generateArabicLetters('middle')">- Medial forms</a></li><br>
+            <li><a href="#" id="endMenu" onclick="generateArabicLetters('end')">- Final forms</a></li>
+
+        </ul>
+    </div>
+</div>
+
+<!-- Title Bar -->
+<div id="title">
+    <div class="menu-icon" id="mobileMenuIcon" onclick="toggleMobileMenu()"><img src="menu.png" style="width:30px;height:30px"></div>
+    <a href="https://xpressquran.com" target="_blank"><img src="logo.png" class="logo" alt="Logo"></a><h4>Arabic Alphabet</h4>
+    <a href="#" onclick="showInfoPopup()"><img src="info.png" style="top:20px;width:25px;height:25px;"></a>
+</div><p><br><br></p>
+
+<br></p>
+</p>
+<!--
+<button onclick="checkAudioFiles()">Check for Missing Audio Files</button>
+-->
+
+<div class="grid-container" style="direction: rtl;">
+    <div class="grid-item" data-letter="أ">أ</div>
+    <div class="grid-item" data-letter="ب">ب</div>
+    <div class="grid-item" data-letter="ت">ت</div>
+    <div class="grid-item" data-letter="ث">ث</div>
+    <div class="grid-item" data-letter="ج">ج</div>
+    <div class="grid-item" data-letter="ح">ح</div>
+    <div class="grid-item" data-letter="خ">خ</div>
+    <div class="grid-item" data-letter="د">د</div>
+    <div class="grid-item" data-letter="ذ">ذ</div>
+    <div class="grid-item" data-letter="ر">ر</div>
+    <div class="grid-item" data-letter="ز">ز</div>
+    <div class="grid-item" data-letter="س">س</div>
+    <div class="grid-item" data-letter="ش">ش</div>
+    <div class="grid-item" data-letter="ص">ص</div>
+    <div class="grid-item" data-letter="ض">ض</div>
+    <div class="grid-item" data-letter="ط">ط</div>
+    <div class="grid-item" data-letter="ظ">ظ</div>
+    <div class="grid-item" data-letter="ع">ع</div>
+    <div class="grid-item" data-letter="غ">غ</div>
+    <div class="grid-item" data-letter="ف">ف</div>
+    <div class="grid-item" data-letter="ق">ق</div>
+    <div class="grid-item" data-letter="ك">ك</div>
+    <div class="grid-item" data-letter="ل">ل</div>
+    <div class="grid-item" data-letter="م">م</div>
+    <div class="grid-item" data-letter="ن">ن</div>
+    <div class="grid-item" data-letter="ه">ه</div>
+    <div class="grid-item" data-letter="و">و</div>
+    <div class="grid-item" data-letter="ي">ي</div>
+
+    <!-- Add more grid items with data-letter and data-diacritic attributes -->
+</div>
+
+<div class="popup-container" id="arabic-popup">
+    <div class="popup-content">
+        <div class="popup-header">
+            <span class="popup-close" onclick="closeArabicPopup()">&times;</span>
+        </div>
+        <div class="popup-body">
+            <div class="popup-grid-container grid-container" style="direction: rtl">
+
+                <div class="popup-grid-item popup-letter grid-item" id="letter-without-diacritics" data-diacritic="without"></div>
+                <div class="popup-grid-item popup-letter grid-item" id="letter-with-fatha" data-diacritic="fatha"></div>
+                <div class="popup-grid-item popup-letter grid-item" id="letter-with-kasrah" data-diacritic="kasra"></div>
+                <div class="popup-grid-item popup-letter grid-item" id="letter-with-damma" data-diacritic="dhumma"></div>
+
+            </div>
+
+
+        </div>
+    </div>
+</div>
+
+
+
+<div class="popup-container" id="info-popup" style="">
+    <div class="popup-content">
+        <div class="popup-header">
+            <span class="popup-close" onclick="closeInfoPopup()">&times;</span>
+        </div>
+        <h4 style="text-align:center">How to use this app</h4>
+        <p>
+        <li>Tap on an Arabic letter to see that letter with and without diacritics. Tap on the letters to listen to the sound that it makes. </li>
+
+        <p>
+            <br>
+        <p style="text-align:right">
+            Discover more on <a href="https://xpressquran.com" target="_blank">XpressQuran.com</a>
+
+        </p>
+    </div>
+</div>
+
+
+</body>
+</html>
